@@ -1,0 +1,73 @@
+{
+  "admin": {
+    "mobile": "7645862234",
+    "userId": "admin2026",
+    "password": "Vishal1234@$",
+    "otp": "764586",
+    "otpVerified": true,
+    "registered": true
+  },
+  "clients": [],
+  "loans": [],
+  "employees": [],
+  "dsas": [],
+  "branches": [],
+  "attendance": [],
+  "leaves": [],
+  "notifications": [
+    {
+      "id": "NOTIF1",
+      "title": "CRM Workspace Live",
+      "message": "Vishal Enterprises CRM initialized successfully. Start by registering employees, DSAs, and branches.",
+      "time": "24/7/2026, 4:09:03 am"
+    }
+  ],
+  "permissions": {
+    "Manager": [
+      "Dashboard",
+      "Customer Management",
+      "Loan Management",
+      "Employee Management",
+      "Reports"
+    ],
+    "Branch Manager": [
+      "Dashboard",
+      "Customer Management",
+      "Loan Management",
+      "Reports",
+      "DSA Partner Panel"
+    ],
+    "Team Leader": [
+      "Dashboard",
+      "Customer Management",
+      "Loan Management"
+    ],
+    "Loan Officer": [
+      "Customer Management",
+      "Loan Management"
+    ],
+    "Sales Executive": [
+      "Customer Management",
+      "Loan Management"
+    ],
+    "DSA": [
+      "DSA Partner Panel",
+      "Customer Management",
+      "Loan Management"
+    ],
+    "Field Executive": [
+      "Customer Management"
+    ],
+    "Telecaller": [
+      "Customer Management"
+    ],
+    "Accountant": [
+      "Dashboard",
+      "Commission Management"
+    ],
+    "HR Executive": [
+      "Employee Management",
+      "Reports"
+    ]
+  }
+}

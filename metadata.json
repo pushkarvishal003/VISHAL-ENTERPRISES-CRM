@@ -1,0 +1,6 @@
+{
+  "name": "Vishal Enterprises CRM",
+  "description": "Enterprise-grade Loan Management CRM for Vishal Enterprises with Admin OTP registration, Staff, DSA, and Branch portals, integrated with server-side Gemini AI features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
